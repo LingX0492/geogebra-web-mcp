@@ -1,0 +1,17 @@
+{
+  "name": "geogebra-web-mcp",
+  "version": "0.1.0",
+  "description": "MCP Server for controlling GeoGebra via web (geogebra.org/classic) using Puppeteer. No desktop install needed.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["mcp", "geogebra", "puppeteer", "claude", "model-context-protocol", "geometry"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "puppeteer": "^25.0.4"
+  }
+}
